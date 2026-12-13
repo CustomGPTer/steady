@@ -10,7 +10,41 @@
 
 ## About Steady
 
-Steady is a free Android app for stopping or cutting down on alcohol, drugs or both: clear-day counts that never reset to zero, Urge now in one tap, CBT and motivational tools, 40 short lessons, ten five-day programmes, a drink diary in UK units and a report for your GP or keyworker. Encrypted on your phone, no adverts, no account.
+Steady counts every clear day, gets you through cravings with Urge now, and teaches the skills that make change last, with a drink diary in UK units, monthly questionnaires and a report for your GP or keyworker. Everything stays on your phone.
+
+### Every day
+
+- **Clear days that count:** Your current run and your total clear days. The total never goes back to zero, because a lapse doesn't wipe out the days you've done.
+- **Check in in thirty seconds:** How strong the urge is, whether you drank or used, and if you want, the feeling, HALT, triggers, where you were, who with and what helped.
+- **Urge now, in one tap:** Ride the urge, wait fifteen minutes, play it forward, read your reasons, call or text your people, breathe, ground yourself or ring a help line.
+
+### Tools for the long run
+
+- **Thought Reframe:** Catch the thought that gives you permission, with eleven common traps such as “just one won’t hurt”, and answer it.
+- **Weigh it up and Risky times:** Weigh the good and less good of changing, and plan ahead for the times you know will be hard, with a private reminder.
+- **Rebuild:** Small, graded steps back towards the things that used to fill the gap.
+
+### Learning
+
+- **40 short lessons:** Two or three minutes each, in eight topics, from how cravings work to cutting down safely and living well without it.
+- **Ten five-day programmes:** Each day has a lesson, something to try and one question to reflect on.
+
+### Your record
+
+- **Insights and gains:** Patterns in your urges, the money and time you are getting back, and gentle notes on what often changes.
+- **Drink diary and questionnaires:** UK units against a weekly limit, the AUDIT and AUDIT-C used by the NHS, and the Severity of Dependence Scale for drugs.
+- **A report for your GP or keyworker:** A clear PDF of your plan, clear days, check-ins, patterns and scores, previewed before you share it.
+
+### Safety first
+
+- **Stopping safely:** Clear guidance on when stopping suddenly needs medical help, for alcohol and benzodiazepines above all.
+- **Staying safer:** General harm-reduction information on overdose, mixing and emergencies, plus UK help lines for alcohol and drugs.
+
+### Private by design
+
+- **Locked and discreet:** Encrypted on your phone, with a PIN or fingerprint lock, and a home-screen name and icon of your choice.
+- **Backup you control:** A password-locked backup file and a daily copy to a folder you pick.
+- **Routines, widgets and Health Connect:** Tick off meetings, appointments and prescribed medicines, add widgets, and compare urges with sleep and steps if you like.
 
 ## Download the Steady APK
 
